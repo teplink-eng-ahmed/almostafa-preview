@@ -1,1 +1,6 @@
-{"app_name":"almostafa_supplies","version":"1.0.3","build_number":"4","package_name":"almostafa_supplies"}
+{
+  "min_version_code": 5,
+  "latest_version_code": 5,
+  "store_url": "",
+  "note": "Below min_version_code the app blocks until it is updated; below latest_version_code it asks once and can be put off. Bump both when a build must reach every phone."
+}
