@@ -1,0 +1,33 @@
+{
+ "category": [
+  {
+   "id": 5,
+   "name": "فوط ميكروفيبر 40*30",
+   "price": "108.00",
+   "url": "https://almostafa-supplies.odoo.com/shop/ادوات-1/فوط-ميكروفيبر-40-30-5",
+   "imageUrl": "https://almostafa-supplies.odoo.com/web/image/product.product/5/image_512"
+  },
+  {
+   "id": 6,
+   "name": "فوط ارضية قطن 100%",
+   "price": "180.00",
+   "url": "https://almostafa-supplies.odoo.com/shop/ادوات-1/فوط-ارضية-قطن-100-6",
+   "imageUrl": "https://almostafa-supplies.odoo.com/web/image/product.product/6/image_512"
+  },
+  {
+   "id": 7,
+   "name": "فوط صفراء",
+   "price": "72.00",
+   "url": "https://almostafa-supplies.odoo.com/shop/ادوات-1/فوط-صفراء-7",
+   "imageUrl": "https://almostafa-supplies.odoo.com/web/image/product.product/7/image_512"
+  }
+ ],
+ "detail": {
+  "id": 6,
+  "name": "فوط ارضية قطن 100%",
+  "price": "180.00",
+  "url": "https://almostafa-supplies.odoo.com/shop/%D8%A7%D8%AF%D9%88%D8%A7%D8%AA-1/%D9%81%D9%88%D8%B7-%D8%A7%D8%B1%D8%B6%D9%8A%D8%A9-%D9%82%D8%B7%D9%86-100-6",
+  "imageUrl": "https://almostafa-supplies.odoo.com/web/image/product.template/6/image_1024?unique=dfbad65",
+  "description": "فوط ارضية قطن 100%"
+ }
+}
