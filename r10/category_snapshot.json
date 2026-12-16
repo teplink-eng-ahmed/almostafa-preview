@@ -1,0 +1,37 @@
+[
+ {
+  "name": "أدوات",
+  "slug": "ادوات-1",
+  "url": "https://almostafa-supplies.odoo.com/shop/category/%D8%A7%D8%AF%D9%88%D8%A7%D8%AA-1",
+  "productCount": 3,
+  "imageUrl": "https://almostafa-supplies.odoo.com/web/image/product.product/5/image_512"
+ },
+ {
+  "name": "معطرات",
+  "slug": "معطرات-9",
+  "url": "https://almostafa-supplies.odoo.com/shop/category/%D9%85%D8%B9%D8%B7%D8%B1%D8%A7%D8%AA-9",
+  "productCount": 6,
+  "imageUrl": "https://almostafa-supplies.odoo.com/web/image/product.product/70/image_512"
+ },
+ {
+  "name": "مطهر",
+  "slug": "مطهر-10",
+  "url": "https://almostafa-supplies.odoo.com/shop/category/%D9%85%D8%B7%D9%87%D8%B1-10",
+  "productCount": 7,
+  "imageUrl": "https://almostafa-supplies.odoo.com/web/image/product.product/4/image_512"
+ },
+ {
+  "name": "مبيدات حشرية",
+  "slug": "مبيدات-حشرية-11",
+  "url": "https://almostafa-supplies.odoo.com/shop/category/%D9%85%D8%A8%D9%8A%D8%AF%D8%A7%D8%AA-%D8%AD%D8%B4%D8%B1%D9%8A%D8%A9-11",
+  "productCount": 4,
+  "imageUrl": "https://almostafa-supplies.odoo.com/web/image/product.product/2/image_512"
+ },
+ {
+  "name": "ملمع اثاث",
+  "slug": "ملمع-اثاث-12",
+  "url": "https://almostafa-supplies.odoo.com/shop/category/%D9%85%D9%84%D9%85%D8%B9-%D8%A7%D8%AB%D8%A7%D8%AB-12",
+  "productCount": 4,
+  "imageUrl": "https://almostafa-supplies.odoo.com/web/image/product.product/3/image_512"
+ }
+]
